@@ -1,0 +1,2 @@
+[console_scripts]
+trace-filter = trace_filter.__main__:main

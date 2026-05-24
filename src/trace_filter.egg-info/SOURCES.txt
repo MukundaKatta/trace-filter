@@ -1,0 +1,16 @@
+LICENSE
+README.md
+pyproject.toml
+src/trace_filter/__init__.py
+src/trace_filter/__main__.py
+src/trace_filter/filter.py
+src/trace_filter/predicates.py
+src/trace_filter/py.typed
+src/trace_filter.egg-info/PKG-INFO
+src/trace_filter.egg-info/SOURCES.txt
+src/trace_filter.egg-info/dependency_links.txt
+src/trace_filter.egg-info/entry_points.txt
+src/trace_filter.egg-info/requires.txt
+src/trace_filter.egg-info/top_level.txt
+tests/test_filter.py
+tests/test_predicates.py
